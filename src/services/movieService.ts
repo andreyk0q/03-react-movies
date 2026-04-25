@@ -8,7 +8,6 @@ interface MoviesResponse {
 }
 
 export async function fetchMovies(query: string): Promise<Movie[]> {
-  console.log("TOKEN:", import.meta.env.VITE_TMDB_TOKEN);
 
   const response = await axios.get<MoviesResponse>(
     `${BASE_URL}/search/movie`,
